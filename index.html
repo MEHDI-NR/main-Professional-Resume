@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Senpegino — Professional Resume & Portfolio">
+<meta name="theme-color" content="#0b120e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230b120e'/%3E%3Ccircle cx='50' cy='50' r='26' fill='none' stroke='%23d4af37' stroke-width='6'/%3E%3Ccircle cx='50' cy='50' r='8' fill='%23d4af37'/%3E%3C/svg%3E">
+<title>Senpegino — Resume & Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=20260825n">
+<style>
+  :root { --font-fa:"Vazirmatn","Tahoma",sans-serif; }
+  #boot-splash{position:fixed;inset:0;z-index:400;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;background:#0b120e;color:#eef3ee}
+  #boot-splash.hide{opacity:0;pointer-events:none;transition:opacity .35s ease}
+  .boot-spin{position:relative;width:72px;height:72px}
+  .boot-spin i,.boot-spin b{position:absolute;border-radius:50%;box-sizing:border-box}
+  .boot-spin i{inset:0;border:3px solid rgba(212,175,55,.22);border-top-color:#d4af37;animation:bootSpin .85s linear infinite}
+  .boot-spin b{inset:20px;border:2.5px solid rgba(240,214,138,.2);border-bottom-color:#f0d68a;animation:bootSpin .65s linear infinite reverse}
+  #boot-msg{font-family:var(--font-fa),Tahoma,sans-serif;font-size:.98rem;letter-spacing:.04em;color:#d4af37}
+  @keyframes bootSpin{to{transform:rotate(360deg)}}
+  body.booting #site-wrap,body.booting #net-bg,body.booting .royal-strip{visibility:hidden}
+</style>
+</head>
+<body class="booting">
+<div id="boot-splash" aria-live="polite">
+  <div class="boot-spin" aria-hidden="true"><i></i><b></b></div>
+  <p id="boot-msg">درحال پردازش سایت ...</p>
+</div>
+<a class="skip-link" href="#home">محتوا</a>
+<div id="scroll-progress" aria-hidden="true"></div>
+<button type="button" id="back-top" class="back-top" onclick="APP.toTop()" hidden title="Top" aria-label="Top">↑</button>
+
+<!-- Background layers (behind everything) -->
+<canvas id="net-bg"></canvas>
+<div class="royal-strip" id="royal-top"></div>
+<div class="royal-strip" id="royal-bottom"></div>
+
+<!-- ============ PUBLIC SITE ============ -->
+<div id="site-wrap">
+
+  <!-- Navbar -->
+  <nav id="navbar"></nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu"></div>
+
+  <!-- Hero -->
+  <section class="hero" id="home"><div id="hero"></div></section>
+
+  <!-- About -->
+  <section class="section" id="about" style="padding-top:0"></section>
+
+  <!-- Resume -->
+  <section class="section" id="resume"></section>
+
+  <!-- LinkedIn / Resume -->
+  <section class="section" id="linkedin" style="padding-top:0"></section>
+
+  <!-- Portfolio -->
+  <section class="section" id="portfolio"></section>
+
+  <!-- Contact -->
+  <section class="section" id="contact" style="padding-top:0"></section>
+
+  <!-- Footer -->
+  <footer id="footer"></footer>
+
+  <!-- Language modal -->
+  <div id="lang-modal">
+    <div class="glass lang-box">
+      <h2>🌍</h2>
+      <h2 id="lm-title">زبان خود را انتخاب کنید</h2>
+      <p id="lm-sub">Select your preferred language</p>
+      <div class="lang-grid">
+        <div class="lang-card" onclick="APP.setLang('fa')">فارسی<small>Persian</small></div>
+        <div class="lang-card" onclick="APP.setLang('en')">English<small>English</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings modal -->
+  <div class="modal" id="settings-modal">
+    <div class="modal-box glass" id="settings-body">
+      <button class="modal-close" onclick="APP.closeSettings()">✕</button>
+    </div>
+  </div>
+
+  <!-- Project detail modal (with comments) -->
+  <div class="modal" id="detail-modal">
+    <div class="modal-box glass" id="detail-body"></div>
+  </div>
+
+</div><!-- /site-wrap -->
+
+<!-- ============ ADMIN PANEL (isolated) ============ -->
+<div id="admin-app"></div>
+
+<!-- Toast -->
+<div id="toast"></div>
+
+<!-- Scripts -->
+<script src="data/default-data.js?v=20260825n"></script>
+<script src="js/i18n.js?v=20260825n"></script>
+<script src="js/themes.js?v=20260825n"></script>
+<script src="js/security.js?v=20260825n"></script>
+<script src="js/data.js?v=20260825n"></script>
+<script src="js/animations.js?v=20260825n"></script>
+<script src="js/app.js?v=20260825n"></script>
+<script src="js/admin.js?v=20260825n"></script>
+</body>
+</html>

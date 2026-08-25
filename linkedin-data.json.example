@@ -1,0 +1,17 @@
+{
+  "username": "your-linkedin-username",
+  "profileUrl": "https://www.linkedin.com/in/your-linkedin-username",
+  "headline": "Senior Web Developer at Example",
+  "summary": "This is a public summary of your profile. The site auto-imports this when you click 'دریافت خودکار اطلاعات' in Admin → LinkedIn.",
+  "firstName": "Your",
+  "lastName": "Name",
+  "positions": [
+    { "title": "Senior Web Developer", "company": "Example Co", "start": "2021", "end": "" }
+  ],
+  "education": [
+    { "degree": "B.Sc. Computer Engineering", "school": "Example University", "year": "2019" }
+  ],
+  "certificates": [
+    { "title": "Web Design Certificate", "issuer": "Example Institute", "year": "2022" }
+  ]
+}
