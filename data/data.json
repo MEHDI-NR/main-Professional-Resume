@@ -13,15 +13,7 @@
     "customAccent": "",
     "customColors": [],
     "customBgs": [],
-    "accountLooks": {
-      "mahdi": {
-        "colors": [],
-        "bgs": [],
-        "accent": "theme",
-        "bg": "",
-        "theme": "emerald-gold"
-      }
-    },
+    "accountLooks": {},
     "bgColor": "",
     "darkMode": true,
     "optimized": false,
@@ -911,6 +903,24 @@
       "commentsOpen": true,
       "comments": [],
       "created": 1787609400705
+    },
+    {
+      "id": "prjs6umsu",
+      "titleFa": "sonora ذخیره صدای ویدیو , تبدیل mp4 به mp3",
+      "titleEn": " sonora mp4 to mp3 (mp3 editor) ",
+      "categoryId": "cat_app",
+      "url": "https://mehdi-nr.github.io/sonora-main/",
+      "image": "",
+      "descFa": "اگر میخوای صدای ویدیویی که داریو با هر فرمت و کیفیت صوتی که خواستی ذخیره کنی ازاین اپ استفاده کن.\nحتی میتونی فایل صوتی خودتو ویرایش کنی کیفیتشو تغییر بدی و فرمتشو عوض کنی.",
+      "descEn": " sonora mp4 to mp3 (mp3 editor) ",
+      "tags": [
+        "سونورا sonora"
+      ],
+      "featured": true,
+      "commentMode": "auto",
+      "commentsOpen": true,
+      "comments": [],
+      "created": 1797018757135
     }
   ],
   "users": [
@@ -938,5 +948,5 @@
     "version": 1,
     "authRev": 2
   },
-  "_ts": 1787662263578
+  "_ts": 1797018909154
 }
